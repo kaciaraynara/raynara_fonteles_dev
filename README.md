@@ -8,9 +8,6 @@
 
 ## 💻 Sobre Mim / About Me
 
-| Português | English |
-|-----------|---------|
-| Engenheira de Software graduada pela **Unifor (2025)**. Especialista em transformar requisitos complexos em soluções de código escaláveis e eficientes, com forte foco em impacto social e inovação tecnológica. | Software Engineer graduated from **Unifor (2025)**. Expert in transforming complex requirements into scalable and efficient code solutions, with a strong focus on social impact and technological innovation. |
 
 | Português | English |
 |-----------|---------|
